@@ -1,0 +1,162 @@
+# Resume of Torsten Matt Schwarz
+# Format: JSON Resume schema (https://jsonresume.org/schema), written as YAML.
+# Render with any JSON Resume theme after converting to JSON.
+
+basics:
+  name: Torsten Matt Schwarz
+  label: AI Automation Builder & Trainer | Claude Code, MCP, AI Video Workflows
+  email: info@blacmedia.com
+  url: https://github.com/TMBlacGit
+  summary: >-
+    I build small, practical AI tools and automations for small and medium
+    businesses: custom web apps, MCP integrations, Claude Code workflows and
+    automated video pipelines. I am not a classically trained software
+    developer. I build with Claude Code every day and ship tools I use myself,
+    from a self-hosted task manager to a local AI video search for a NAS
+    archive. Since 2024 I have taught 200+ non-technical adults to use AI
+    and automation in their own work, in a government-accredited 6-12 month
+    certification programme. Before that I spent 8+ years in video
+    production for brands like Mercedes-Benz, IKEA and Johnson & Johnson,
+    which is why I care about tools that are simple to use and explain.
+  location:
+    city: Berlin
+    countryCode: DE
+    region: Berlin / Las Palmas de Gran Canaria
+  remote: Open to remote work worldwide and on-site work in London
+  profiles:
+    - network: GitHub
+      username: TMBlacGit
+      url: https://github.com/TMBlacGit
+
+services:
+  - name: Small apps and vibe-coded tools for SMBs
+    description: Internal tools, dashboards, self-hosted web apps and prototypes, built quickly with Claude Code.
+  - name: AI automation
+    description: Claude, MCP servers, Make, Zapier, Notion, APIs and webhooks connected into workflows that save real time.
+  - name: AI video workflows
+    description: Automated rough cuts, shorts from long-form, animated overlays and upload pipelines (HyperFrames, Remotion, ffmpeg, CapCut).
+  - name: AI training and onboarding
+    description: Workshops, cohort programmes and 1:1 coaching that get non-technical teams using AI tools on their own.
+
+work:
+  - name: Future AI Solutions GmbH
+    position: YouTube Content Creator (AI topics), freelance
+    location: Remote
+    startDate: 2026-09
+    summary: German-language YouTube channel for an AI consultancy about practical AI use in small and medium businesses.
+    highlights:
+      - Script, host, film and edit videos on practical AI tools for SMBs
+      - Built my own Claude Code pipeline for this channel - automated rough cut, overlays, shorts and scheduled uploads
+
+  - name: LWB Marketing Fachverlagsgesellschaft mbH (DVL - digital.verkaufen.lernen)
+    position: Instructor & Video Coach (Head of Content for the first 6 months)
+    location: Remote
+    startDate: 2024-04
+    summary: Live instructor in a government-accredited (AZAV) 6-12 month certification programme on AI automation and digital workflows.
+    highlights:
+      - Design and run live sessions 2-3 times a week for cohorts of around 40 adults, 200+ participants so far
+      - Coach non-technical professionals (e.g. insurance, agencies) to use AI tools and automations on their own, in group and 1:1 sessions
+      - Teach database logic, automation workflows, API integrations and tools like Make, Zapier, Notion, Langdock and Canva
+      - As Head of Content, restructured a catalogue of 1,000+ training videos into clearer learning paths and introduced new formats (testimonials, explainers, tutorials)
+
+  - name: No Content for Old Men (collective)
+    position: Co-Founder & Senior Camera Operator
+    location: Berlin
+    startDate: 2022-03
+    endDate: 2025-01
+    highlights:
+      - Co-founded a production collective with a business partner to win larger brand and broadcast projects
+      - Shot and edited 10 seasons of branded entertainment for Johnson & Johnson (YouTube channel grew from 0 to 131k subscribers)
+      - Produced content for ARD, FUNK/ZDF and IKEA; one channel grew to 256k+ subscribers and 2M+ views
+      - Developed and produced an interactive 360 degree VR app for a non-profit combating racism
+
+  - name: BlacMedia
+    position: Videographer / Editor, freelance
+    location: Berlin
+    startDate: 2018-01
+    highlights:
+      - Camera and editing for Mercedes-Benz, Honda and Dacia
+      - Sole external camera operator for a 1-month documentary shoot in the Colombian Amazon, resulting in 3 episodes for a German YouTuber with 2.3M+ subscribers
+      - Filmed for the TV show "Survivor" in Fiji
+      - Branded content for Microsoft (Unlocked) and an Adidas VR football tournament
+      - Wrote, hosted and produced on-camera tutorials about AI tools
+
+  - name: UFA GmbH
+    position: Video Producer / Camera Operator
+    location: Cologne / Berlin
+    startDate: 2016
+    endDate: 2018
+
+  - name: T-Systems Multimedia Solutions GmbH
+    position: Content Producer
+    location: Dresden
+    startDate: 2014
+    endDate: 2014
+
+projects:
+  - name: BlacTask
+    description: Self-hosted replacement for MeisterTask - Kanban board with custom fields, formulas, automations and a client-side encrypted vault.
+    highlights:
+      - MariaDB backend, connected to Claude through my own MCP server, so Claude can read and update tasks, notes and attachments
+      - In daily use as my own project management tool
+    keywords: [JavaScript, PHP, MariaDB, MCP, Claude Code]
+    type: application
+
+  - name: BlacFootageCrawler
+    description: Local AI video search for a NAS footage archive - find clips by image content, speech and faces, also from inside Claude via MCP.
+    keywords: [Python, local AI, video search, face recognition, MCP]
+    type: application
+
+  - name: Photoframe
+    description: Self-hosted digital photo frame for old iPads and tablets.
+    keywords: [Node.js, Express, SQLite, Docker, Synology NAS]
+    type: application
+
+  - name: BlacTag Timeline
+    description: Local location timeline for AirTags and Find My devices on a Mac mini, with map playback and CSV/GPX/GeoJSON export.
+    keywords: [Python, SQLite, maps]
+    type: application
+
+  - name: Claude Code video skills
+    description: A set of reusable Claude Code skills that automate my video work.
+    highlights:
+      - Talking-head rough cut - picks the best take per script sentence, drops slips and repeats, writes a ready CapCut project plus an EDL
+      - Shorts from long-form - builds 9:16 shorts with overlays and subtitles from a finished episode, without opening an editor
+      - Gameplay pipeline - syncs external mic by audio, trims, transcribes, finds short-worthy moments, renders shorts and thumbnails
+      - YouTube upload automation - uploads from a plan file with titles, thumbnails, playlists and scheduled release dates via the YouTube Data API
+    keywords: [Claude Code, ffmpeg, Whisper, HyperFrames, Remotion, YouTube Data API]
+    type: automation
+
+skills:
+  - name: Vibe coding and AI-assisted development
+    keywords: [Claude Code, MCP servers, Claude Projects, prompt and system-prompt design, AI agents, JavaScript, Python, PHP, Node.js, SQLite, MariaDB, Docker, Git and GitHub]
+  - name: Automation and integrations
+    keywords: [Make, Zapier, Notion, APIs, webhooks, Langdock, Airtable]
+  - name: AI video
+    keywords: [ffmpeg, Whisper transcription, HyperFrames, Remotion, CapCut, automated editing, motion overlays]
+  - name: Training and enablement
+    keywords: [cohort programmes, live workshops, "1:1 coaching", curriculum design, learning paths, remote facilitation]
+  - name: Video production
+    keywords: [camera, editing, Adobe Creative Suite, CapCut, Canva, on-camera hosting]
+
+education:
+  - institution: Hochschule Mittweida, University of Applied Sciences
+    area: Media Management & Design
+    studyType: Studies
+    startDate: 2013
+    endDate: 2016
+    score: "1.5 (German scale)"
+  - institution: California State University, Fullerton (USA)
+    area: Cinema & TV Arts
+    studyType: Exchange studies, DAAD scholarship
+    startDate: 2015
+    endDate: 2015
+    score: "1.4 (German scale)"
+
+languages:
+  - language: German
+    fluency: Native
+  - language: English
+    fluency: Native
+  - language: Spanish
+    fluency: Basic (A1)
